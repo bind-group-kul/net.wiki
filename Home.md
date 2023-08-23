@@ -1,9 +1,7 @@
 <img width="600" alt="image" src="https://github.com/bind-group-kul/net/assets/138701702/28612089-1ef0-4cc0-bdd0-bfef87812d82">
 
-\----------------
-
+\----------------  
 :: USER GUIDE ::
-
 
 NET is an open-source MATLAB software for large-scale analysis of high-density electroencephalographic (hdEEG) data, from raw signals to activity and/or connectivity values.
 
@@ -24,7 +22,25 @@ There are two option to run NET:
 
 You don't need to add NET to the path, the software will do it automatically.
 
-###
 ***
- Use NET with the GUI
+
+### Use NET with the GUI
 <img width="600" alt="gui" src="https://github.com/bind-group-kul/net/assets/138701702/fcdfd5d1-0fcf-4fc3-8667-79e226818f38">
+
+1. choose the processing directory, where NET will save the output of the analyses
+2. add the raw EEG, MRI and electrode positions files with the **Load Datasets** button
+3. set the preprocessing parameters (conversion, head model, signal processing and source localization) with the **View/Edit Prepro Parameters** button
+4. choose how to run the pipeline:
+    *  **Sample Dataset** > one step at a time on the chosen dataset
+    * **All Datasets** > one step on all datasets together
+    * **All Datasets & Steps** > each dataset is fully processed before automatically proceeding to the next one 
+
+The outputs at individual and/or group level can be visualized through the visualization pane at the bottom.
+
+**NOTES:**
+* NET automatically copies two excel files in the processing folder: \*_dataset.xlsx (list of input filenames) and \*_parameters_prepro.xls (preprocessing parameters)
+* to perform activity, connectivity and statistical analysis, select `Load Analysis Parameters` and choose the _template_parameters_analysis.xlsx_ file from the _template_files_ folder. NET will copy it in the processing directory (\*_parameters_analysis.xls)
+* for every dataset, NET creates a subdirectory containing three folders:
+    * _eeg_signal_ > processed channel data, ERP and ERS/ERD results at channel level
+    * _eeg_source_ > source reconstructed EEG data, ERP and ERS/ERD results at cortical level and connectivity results
+    * _mr_data_ > all the files related to the head model
