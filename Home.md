@@ -1,9 +1,11 @@
-<img width="700" alt="image" src="https://github.com/bind-group-kul/net/assets/138701702/28612089-1ef0-4cc0-bdd0-bfef87812d82">
+<img width="600" alt="image" src="https://github.com/bind-group-kul/net/assets/138701702/28612089-1ef0-4cc0-bdd0-bfef87812d82">
 
-----------------
+\----------------
+
 :: USER GUIDE ::
 
-NET is an open-source MATLAB® software for large-scale analysis of high-density electroencephalographic (hdEEG) data, from raw signals to activity and/or connectivity values.
+
+NET is an open-source MATLAB software for large-scale analysis of high-density electroencephalographic (hdEEG) data, from raw signals to activity and/or connectivity values.
 
 
 ## Software requirements
@@ -17,10 +19,12 @@ You can download the latest version of NET from Github ([here](https://github.co
 
 ## Initialization
 There are two option to run NET:
-* through the graphical-user interface (GUI) > open MATLAB® and run _net_start_gui.m_
-* through the main script > open MATLAB® and run _net_start_no_gui.m_
+* through the graphical-user interface (GUI) > open MATLAB and run `net_start_gui.m`
+* through the main script > open MATLAB and run `net_start_no_gui.m`
 
 You don't need to add NET to the path, the software will do it automatically.
 
-## Use NET with the GUI
-
+###
+***
+ Use NET with the GUI
+<img width="600" alt="gui" src="https://github.com/bind-group-kul/net/assets/138701702/fcdfd5d1-0fcf-4fc3-8667-79e226818f38">
