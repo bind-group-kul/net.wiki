@@ -39,8 +39,27 @@ The outputs at individual and/or group level can be visualized through the visua
 
 **NOTES:**
 * NET automatically copies two excel files in the processing folder: \*_dataset.xlsx (list of input filenames) and \*_parameters_prepro.xls (preprocessing parameters)
-* to perform activity, connectivity and statistical analysis, select `Load Analysis Parameters` and choose the _template_parameters_analysis.xlsx_ file from the _template_files_ folder. NET will copy it in the processing directory (\*_parameters_analysis.xls)
+* to perform activity, connectivity and statistical analysis, select `Load Analysis Parameters` and choose the _template_parameters_analysis.xlsx_ file from the _net/template_files_ folder. NET will copy it in the processing directory (\*_parameters_analysis.xls)
 * for every dataset, NET creates a subdirectory containing three folders:
     * _eeg_signal_ > processed channel data, ERP and ERS/ERD results at channel level
     * _eeg_source_ > source reconstructed EEG data, ERP and ERS/ERD results at cortical level and connectivity results
     * _mr_data_ > all the files related to the head model
+
+***
+
+### Use NET with the main script
+1. copy the _template_no_gui.xlsx_ file from _net/template_files_ folder to your processing directory.  
+    !! **NOTE:** Renaming it is possible only before running NET.
+2. fill in all the pre-prepared sheets of the file and set to "on" or "off" the steps that you want to execute
+3. run `net_start_no_gui.m` > select the excel file you have just prepared
+
+**NOTES:**
+* for every dataset, NET creates a subdirectory containing three folders:
+    * _eeg_signal_ > processed channel data, ERP and ERS/ERD results at channel level
+    * _eeg_source_ > source reconstructed EEG data, ERP and ERS/ERD results at cortical level and connectivity results
+    * _mr_data_ > all the files related to the head model
+* it is possible to visualize the results of the process with the GUI: **TO BE UPDATED BEFORE PUBBLICATION**
+    1. select the parent folder of your datasets as processing directory > you will be asked to add the dataset 
+    2. copy-paste the datasets file paths from the data sheet to the new \*_dataset.xlsx
+    3. set again the processing directory and accept to keep the current data/processing files present in the directory
+    4. from the Visualizations pane, choose which dataset/group results to visualize
