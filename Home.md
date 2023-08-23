@@ -39,7 +39,7 @@ The outputs at individual and/or group level can be visualized through the visua
 
 **NOTES:**
 * NET automatically copies two excel files in the processing folder: \*_dataset.xlsx (list of input filenames) and \*_parameters_prepro.xls (preprocessing parameters)
-* to perform activity, connectivity and statistical analysis, select `Load Analysis Parameters` and choose the _template_parameters_analysis.xlsx_ file from the _net/template_files_ folder. NET will copy it in the processing directory (\*_parameters_analysis.xls)
+* to perform activity, connectivity and statistical analysis, select **Load Analysis Parameters** and choose the _template_parameters_analysis.xlsx_ file from the _net/template_files_ folder. NET will copy it in the processing directory (\*_parameters_analysis.xls)
 * for every dataset, NET creates a subdirectory containing three folders:
     * _eeg_signal_ > processed channel data, ERP and ERS/ERD results at channel level
     * _eeg_source_ > source reconstructed EEG data, ERP and ERS/ERD results at cortical level and connectivity results
