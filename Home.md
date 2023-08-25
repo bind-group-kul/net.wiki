@@ -48,9 +48,9 @@ The outputs at individual and/or group level can be visualized through the visua
 ***
 
 ### Use NET with the main script
-1. copy the _template_no_gui.xlsx_ file from _net/template_files_ folder to your processing directory.  
-    !! **NOTE:** Renaming it is possible only before running NET.
-2. fill in all the pre-prepared sheets of the file and set to "on" or "off" the steps that you want to execute
+1. copy the _template_dataset.xlsx_, _template_parameters_prepro.xlsx_ and _template_parameters_analysis.xlsx_ files from _net/template_files_ folder to your processing directory (e.g. _mydirectory_)
+2. rename the three files with the same name of the processing directory (e.g. _mydirectory_dataset.xlsx_)
+3. fill in the Excel files with the information about the datasets and set to "on" or "off" the steps that you want to execute
 3. run `net_start_no_gui.m` > select the excel file you have just prepared
 
 **NOTES:**
@@ -58,8 +58,7 @@ The outputs at individual and/or group level can be visualized through the visua
     * _eeg_signal_ > processed channel data, ERP and ERS/ERD results at channel level
     * _eeg_source_ > source reconstructed EEG data, ERP and ERS/ERD results at cortical level and connectivity results
     * _mr_data_ > all the files related to the head model
-* it is possible to visualize the results of the process with the GUI: **TO BE UPDATED BEFORE PUBBLICATION**
-    1. select the parent folder of your datasets as processing directory > you will be asked to add the dataset 
-    2. copy-paste the datasets file paths from the data sheet to the new \*_dataset.xlsx
-    3. set again the processing directory and accept to keep the current data/processing files present in the directory
-    4. from the Visualizations pane, choose which dataset/group results to visualize
+* it is possible to visualize the results of the process with the GUI:
+    1. run `net_start_gui.m`
+    2. select _mydirectory_ as processing directory
+    3. from the Visualizations pane, choose which dataset/group results to visualize
