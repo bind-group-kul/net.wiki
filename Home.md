@@ -48,10 +48,9 @@ The outputs at individual and/or group level can be visualized through the visua
 ***
 
 ### Use NET with the main script
-1. copy the _template_dataset.xlsx_, _template_parameters_prepro.xlsx_ and _template_parameters_analysis.xlsx_ files from _net/template_files_ folder to your processing directory (e.g. _mydirectory_)
-2. rename the three files with the same name of the processing directory (e.g. _mydirectory_dataset.xlsx_)
-3. fill in the Excel files with the information about the datasets and set to "on" or "off" the steps that you want to execute
-3. run `net_start_no_gui.m` > select the excel file you have just prepared
+1. copy the _template_dataset.xlsx_, _template_parameters_prepro.xlsx_ and _template_parameters_analysis.xlsx_ files from _net/template_files_ folder to _net/net_results_
+2. fill in the Excel files with the information about the datasets and set to "on" or "off" the steps that you want to execute
+3. run `net_start_no_gui.m`
 
 **NOTES:**
 * for every dataset, NET creates a subdirectory containing three folders:
@@ -60,5 +59,5 @@ The outputs at individual and/or group level can be visualized through the visua
     * _mr_data_ > all the files related to the head model
 * it is possible to visualize the results of the process with the GUI:
     1. run `net_start_gui.m`
-    2. select _mydirectory_ as processing directory
+    2. select _net_results_ as processing directory
     3. from the Visualizations pane, choose which dataset/group results to visualize
